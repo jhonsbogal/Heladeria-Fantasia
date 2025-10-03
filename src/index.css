@@ -1,0 +1,30 @@
+.header-fantasia-bg {
+    background-image: url('https://colday.com.mx/cdn/shop/articles/ice-cream-6248119_1280_1280x.jpg?v=1730847389'); 
+    
+    background-size: cover;          
+    background-position: center;     
+    background-repeat: no-repeat;    
+    
+    min-height: 300px; 
+    
+    color: white; 
+}
+
+.header-fantasia-bg h1, 
+.header-fantasia-bg p {
+    color: rgb(255, 255, 255) !important;
+    font-weight: bold;
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+}
+
+.card-text{
+    color: rgb(0, 0, 0);
+}
+.card-title{
+    color: black !important;
+    font-weight: bold;
+}
+.name-product{
+    color: black !important;
+    font-weight: bold !important;
+}
